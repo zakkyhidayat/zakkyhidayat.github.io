@@ -86,4 +86,15 @@ const PROJECTS = [
     tags: ["Design", "Linux", "GRUB", "Open source"],
     repo: "https://github.com/zakkyhidayat/material3-grub",
   },
+  {
+    title: "Slate",
+    summary: "Turns an Android tablet or phone into a real extended monitor for Linux over one USB cable, with touch and pen sent back as input. Pressure and tilt reach apps like Krita and GIMP.",
+    icon: "assets/img/projects/slate-icon.png",
+    platform: "Linux (KDE Plasma 6) and Android",
+    version: "v0.5.0",
+    why: "A fork of UScreen (MIT). Slate's own changes are GPL-3.0-or-later. No packaged release yet, so it builds from source.",
+    tags: ["App", "Linux", "Android", "Open source"],
+    live: "https://zakkyhidayat.github.io/Slate/",
+    repo: "https://github.com/zakkyhidayat/Slate",
+  },
 ];
