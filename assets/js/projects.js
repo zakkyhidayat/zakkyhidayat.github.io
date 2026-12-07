@@ -32,8 +32,9 @@ const PROJECTS = [
     version: "v0.8.4",
     why: "Built because I wanted a simple, modern app that gets straight to reading, with audio recitation planned.",
     tags: ["App", "Quran", "Material 3"],
+    live: "https://zakkyhidayat.github.io/quran/",
     repo: "https://github.com/zakkyhidayat/quran",
-    download: "https://github.com/zakkyhidayat/quran/releases",
+    download: "https://github.com/zakkyhidayat/quran/releases/latest/download/Quran.apk",
   },
   {
     title: "Googlebook on ThinkPad",
@@ -94,7 +95,6 @@ const PROJECTS = [
     version: "v0.5.0",
     why: "A fork of UScreen (MIT). Slate's own changes are GPL-3.0-or-later. No packaged release yet, so it builds from source.",
     tags: ["App", "Linux", "Android", "Open source"],
-    live: "https://zakkyhidayat.github.io/Slate/",
     repo: "https://github.com/zakkyhidayat/Slate",
   },
 ];
