@@ -1,7 +1,8 @@
-// Edit the project list here. Leave live/download/why empty if not available.
+// Edit the project list here. group: "output" (real, used or shipped) or "hobby". Leave live/download/why empty if not available.
 const PROJECTS = [
   {
     title: "Baca PDF",
+    group: "output",
     summary: "Tabbed PDF reader with annotations, form filling, favorites, and dark mode.",
     icon: "assets/img/projects/baca-pdf-icon.png",
     tint: "#c62828",  // optional background tint for icon-only cards
@@ -14,6 +15,7 @@ const PROJECTS = [
   },
   {
     title: "Profil Kesehatan Jabar",
+    group: "output",
     summary: "West Java health profile data, summarized in an easy-to-read form.",
     icon: "assets/img/projects/profil-kesehatan-icon.svg",
     tint: "#2a78d6",
@@ -25,6 +27,7 @@ const PROJECTS = [
   },
   {
     title: "Quran",
+    group: "output",
     summary: "The Qur'an in the Uthmani script of the Madani mushaf, page for page like the printed edition: 604 pages, 15 lines, tajweed colouring. Translations, search, bookmarks, and reminders. No ads, no account, no tracking.",
     icon: "assets/img/projects/quran-icon.png",
     tint: "#1b6b4a",
@@ -38,6 +41,7 @@ const PROJECTS = [
   },
   {
     title: "Googlebook on ThinkPad",
+    group: "hobby",
     summary: "Personal patches that run Googlebook OS on a ThinkPad X13 Gen 2i: fingerprint enrollment, dual boot beside Fedora, and a boot that went from 68 s to 29 s.",
     icon: "assets/img/projects/gbos-icon.png",
     plain: true,  // transparent artwork: no rounded square or shadow around the icon
@@ -49,6 +53,7 @@ const PROJECTS = [
   },
   {
     title: "GenOffice for Android",
+    group: "hobby",
     summary: "Unofficial fork of GenOffice for Android desktops (Googlebook, Samsung DeX): runs GenOffice's own release files on Android, for arm64-v8a and x86_64.",
     icon: "assets/img/projects/officeport-icon.png",
     platform: "Android desktops",
@@ -60,6 +65,7 @@ const PROJECTS = [
   },
   {
     title: "Full Tilt! Pinball for Android",
+    group: "hobby",
     summary: "Full Tilt! Pinball on Android: the Space Cadet table with its original rules, plus Dragon's Keep and Skulduggery rebuilt from the game's code. Bring your own copy of the game.",
     icon: "assets/img/projects/pinball-icon.png",
     platform: "Android",
@@ -71,6 +77,7 @@ const PROJECTS = [
   },
   {
     title: "SidePin",
+    group: "hobby",
     summary: "A KWin script for KDE Plasma 6 that pins any window to the right edge as a floating side panel. It hides when you are not using it, and hovering the edge brings it back.",
     platform: "KDE Plasma 6",
     version: "v3.0.0",
@@ -80,6 +87,7 @@ const PROJECTS = [
   },
   {
     title: "Material 3 GRUB theme",
+    group: "hobby",
     summary: "A dark Material 3 theme for the GRUB boot menu, with a generator script that rebuilds it from its colours and layout, and an installer that asks before each step.",
     icon: "assets/img/projects/grub-icon.png",
     platform: "GRUB 2 on Fedora",
@@ -89,6 +97,7 @@ const PROJECTS = [
   },
   {
     title: "Slate",
+    group: "output",
     summary: "Turns an Android tablet or phone into a real extended monitor for Linux over one USB cable, with touch and pen sent back as input. Pressure and tilt reach apps like Krita and GIMP.",
     icon: "assets/img/projects/slate-icon.png",
     platform: "Linux (KDE Plasma 6) and Android",

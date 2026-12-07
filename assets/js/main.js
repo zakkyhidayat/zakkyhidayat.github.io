@@ -1,4 +1,3 @@
-const list = document.getElementById("projects");
 PROJECTS.forEach(p => {
   const li = document.createElement("li");
   li.className = "project";
@@ -23,7 +22,7 @@ PROJECTS.forEach(p => {
       <div class="tags">${p.tags.map(t => `<span>${t}</span>`).join("")}</div>
       <div class="project-links">${links}</div>
     </div>`;
-  list.appendChild(li);
+  document.getElementById(p.group === "output" ? "output" : "hobby").appendChild(li);
 });
 
 // Local time in Bandung (WIB, UTC+7)
