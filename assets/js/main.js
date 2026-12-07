@@ -3,7 +3,7 @@ PROJECTS.forEach(p => {
   const li = document.createElement("li");
   li.className = "project";
   const links = [
-    p.live && `<a href="${p.live}">Open live</a>`,
+    p.live && `<a href="${p.live}">Website</a>`,
     p.download && `<a href="${p.download}">Download</a>`,
     p.repo && `<a href="${p.repo}">Source</a>`,
   ].filter(Boolean).join("");

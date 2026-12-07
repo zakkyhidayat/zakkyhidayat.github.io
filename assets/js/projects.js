@@ -95,6 +95,7 @@ const PROJECTS = [
     version: "v0.5.0",
     why: "A fork of UScreen (MIT). Slate's own changes are GPL-3.0-or-later. No packaged release yet, so it builds from source.",
     tags: ["App", "Linux", "Android", "Open source"],
+    live: "https://zakkyhidayat.github.io/Slate/",
     repo: "https://github.com/zakkyhidayat/Slate",
   },
 ];
