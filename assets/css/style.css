@@ -137,6 +137,11 @@ footer { display: flex; flex-wrap: wrap; gap: var(--space-xs) var(--space-lg); m
 footer a { color: var(--color-ink); display: inline-flex; align-items: center; min-height: 44px; }
 footer span:first-child { margin-right: auto; }
 
+/* wide view: each section's projects sit in two columns */
+@media (min-width: 60rem) {
+  .projects { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-xl); }
+  .projects .project { border-bottom: var(--rule-hair) solid var(--color-rule); }
+}
 @media (max-width: 60rem) { :root { --gutter: 24px; --space-3xl: 72px; } .rows > li { grid-template-columns: 160px minmax(0, 1fr); } }
 @media (max-width: 40rem) {
   :root { --gutter: 16px; --space-3xl: 56px; }
