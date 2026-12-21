@@ -23,7 +23,6 @@ const PROJECTS = [
     why: "Built as a ready-to-use base for planning documents, reports, and situation analysis, with maps and processed data tables already in place.",
     tags: ["Data", "Planning"],
     repo: "",  // private repo
-    live: "https://profil-kesehatan-jabar.vercel.app/",
   },
   {
     title: "Quran",
