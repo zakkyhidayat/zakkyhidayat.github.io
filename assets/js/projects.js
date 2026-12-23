@@ -108,7 +108,7 @@ const PROJECTS = [
   },
   {
     title: "ThinkHub-qt",
-    group: "hobby",
+    group: "output",
     summary: "A Qt 6 app and KDE Plasma tray applet that shows a ThinkPad's battery, temperatures, fan and hardware details on Linux, and changes the controls your model supports.",
     icon: "assets/img/projects/thinkhub-icon.png",
     platform: "ThinkPad on Linux (KDE Plasma 6)",
