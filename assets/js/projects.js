@@ -1,4 +1,4 @@
-// Edit the project list here. group: "output" (real, used or shipped) or "hobby". Leave live/download/why empty if not available.
+// Edit the project list here. group: "output" (real, used or shipped), "hobby", or "postponed". Leave live/download/why empty if not available.
 const PROJECTS = [
   {
     title: "Baca PDF",
@@ -15,7 +15,7 @@ const PROJECTS = [
   },
   {
     title: "Profil Kesehatan Jabar",
-    group: "output",
+    group: "postponed",
     summary: "West Java health profile data, summarized in an easy-to-read form.",
     icon: "assets/img/projects/profil-kesehatan-icon.svg",
     tint: "#2a78d6",
@@ -105,5 +105,17 @@ const PROJECTS = [
     tags: ["App", "Linux", "Android", "Open source"],
     live: "https://zakkyhidayat.github.io/Slate/",
     repo: "https://github.com/zakkyhidayat/Slate",
+  },
+  {
+    title: "ThinkHub-qt",
+    group: "hobby",
+    summary: "A Qt 6 app and KDE Plasma tray applet that shows a ThinkPad's battery, temperatures, fan and hardware details on Linux, and changes the controls your model supports.",
+    icon: "assets/img/projects/thinkhub-icon.png",
+    platform: "ThinkPad on Linux (KDE Plasma 6)",
+    version: "v0.6.2",
+    why: "A fork of ThinkHub, rebuilt from GTK to Qt. Built with AI help; tested only on a ThinkPad X13 Gen 2i with openSUSE Tumbleweed.",
+    tags: ["App", "Qt", "Rust", "Open source"],
+    repo: "https://github.com/zakkyhidayat/ThinkHub-qt",
+    download: "https://github.com/zakkyhidayat/ThinkHub-qt/releases/tag/v0.6.2",
   },
 ];
